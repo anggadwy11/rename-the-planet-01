@@ -6,7 +6,7 @@ import pathlib
 # (a 98-degree tilt), so the why fits no other planet — and everyone knows
 # hitting snooze and never getting up. That is a Monday Morning. The laugh
 # comes from the idea, not a pun on the name Uranus, it reads cold with no
-# slang to decode, and the sting lands on the last word. 129 chars: inside
+# slang to decode, and the sting lands on the last word. 128 chars: inside
 # the 1-200 gate, written with no trailing newline.
 TEXT = "Uranus is now Monday Morning \u2014 the only planet that orbits on its side, like it hit snooze 4 billion years ago and never got up."
 
